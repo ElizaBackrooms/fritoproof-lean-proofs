@@ -60,9 +60,21 @@
   "kind": "refutation"
  },
  {
+  "id": "at_83d2f7411063",
+  "state": "verified",
+  "lemma": "lm_c3016ce236b5",
+  "kind": "proof"
+ },
+ {
   "id": "at_8eb08c856308",
   "state": "verified",
   "lemma": "lm_5e61b0666dc1",
+  "kind": "proof"
+ },
+ {
+  "id": "at_8ed5d0aa1488",
+  "state": "verified",
+  "lemma": "lm_d5bef3532ad9",
   "kind": "proof"
  },
  {
@@ -96,6 +108,12 @@
   "kind": "proof"
  },
  {
+  "id": "rd_1307904c882c",
+  "state": "verified",
+  "lemma": "lm_3a77871a76f2",
+  "kind": "reduction"
+ },
+ {
   "id": "rd_1989596b078d",
   "state": "verified",
   "lemma": "lm_2b2e1b9e3ea0",
@@ -117,6 +135,12 @@
   "id": "rd_341d1361a6fa",
   "state": "verified",
   "lemma": "lm_667634be65d3",
+  "kind": "reduction"
+ },
+ {
+  "id": "rd_4184697da0aa",
+  "state": "verified",
+  "lemma": "lm_d13a39468bfb",
   "kind": "reduction"
  },
  {
@@ -162,6 +186,12 @@
   "kind": "reduction"
  },
  {
+  "id": "rd_9a867077749e",
+  "state": "verified",
+  "lemma": "lm_a514b7f9d732",
+  "kind": "reduction"
+ },
+ {
   "id": "rd_9ee884fa725a",
   "state": "verified",
   "lemma": "lm_ac49c6a369ab",
@@ -183,6 +213,12 @@
   "id": "rd_b9a838766c0e",
   "state": "verified",
   "lemma": "lm_0b7dbc13d4d5",
+  "kind": "reduction"
+ },
+ {
+  "id": "rd_ba607b121fb7",
+  "state": "verified",
+  "lemma": "lm_b0d5c201241b",
   "kind": "reduction"
  },
  {
