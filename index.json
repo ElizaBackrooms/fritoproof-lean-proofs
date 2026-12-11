@@ -36,9 +36,21 @@
   "kind": "proof"
  },
  {
+  "id": "at_409b9590d473",
+  "state": "verified",
+  "lemma": "lm_a65aceebc340",
+  "kind": "proof"
+ },
+ {
   "id": "at_44528c5cba10",
   "state": "verified",
   "lemma": "lm_60733d5dfca8",
+  "kind": "proof"
+ },
+ {
+  "id": "at_4ace337919af",
+  "state": "verified",
+  "lemma": "lm_f3df81a53554",
   "kind": "proof"
  },
  {
@@ -54,9 +66,27 @@
   "kind": "proof"
  },
  {
+  "id": "at_58f609b5b66d",
+  "state": "verified",
+  "lemma": "lm_b88495059808",
+  "kind": "proof"
+ },
+ {
+  "id": "at_5fce374268c6",
+  "state": "verified",
+  "lemma": "lm_140425e00d7a",
+  "kind": "proof"
+ },
+ {
   "id": "at_6396af9d6482",
   "state": "verified",
   "lemma": "lm_fedbec5b1f4b",
+  "kind": "proof"
+ },
+ {
+  "id": "at_6982c22b762f",
+  "state": "verified",
+  "lemma": "lm_79531b3b7688",
   "kind": "proof"
  },
  {
@@ -120,9 +150,21 @@
   "kind": "proof"
  },
  {
+  "id": "at_9edda040eb97",
+  "state": "verified",
+  "lemma": "lm_c0159736daa9",
+  "kind": "proof"
+ },
+ {
   "id": "at_a13d15139b5a",
   "state": "verified",
   "lemma": "lm_fb0a34c06d05",
+  "kind": "proof"
+ },
+ {
+  "id": "at_a1a04308ed0e",
+  "state": "verified",
+  "lemma": "lm_ac0361d3aa3d",
   "kind": "proof"
  },
  {
@@ -174,6 +216,12 @@
   "kind": "proof"
  },
  {
+  "id": "at_e4d5d6ab1385",
+  "state": "verified",
+  "lemma": "lm_bad217faac4b",
+  "kind": "proof"
+ },
+ {
   "id": "at_e6882cb3a3fa",
   "state": "verified",
   "lemma": "lm_630375094f64",
@@ -192,6 +240,18 @@
   "kind": "proof"
  },
  {
+  "id": "at_f736c4f23a5e",
+  "state": "verified",
+  "lemma": "lm_0bc994747114",
+  "kind": "proof"
+ },
+ {
+  "id": "at_fda1e0042c76",
+  "state": "verified",
+  "lemma": "lm_ddab02e92834",
+  "kind": "proof"
+ },
+ {
   "id": "at_fe17554e2e87",
   "state": "verified",
   "lemma": "lm_212f6fd3f591",
@@ -202,6 +262,18 @@
   "state": "verified",
   "lemma": "lm_de2a0c44ba74",
   "kind": "proof"
+ },
+ {
+  "id": "rd_01f917c3dd04",
+  "state": "verified",
+  "lemma": "lm_6a5bad1a6b3b",
+  "kind": "reduction"
+ },
+ {
+  "id": "rd_0209234cd4f1",
+  "state": "verified",
+  "lemma": "lm_9f77aa587fdc",
+  "kind": "reduction"
  },
  {
   "id": "rd_099929fc22ec",
@@ -228,9 +300,21 @@
   "kind": "reduction"
  },
  {
+  "id": "rd_2021aeb557ec",
+  "state": "verified",
+  "lemma": "lm_80e32bedf0c5",
+  "kind": "reduction"
+ },
+ {
   "id": "rd_22ceeed5eb05",
   "state": "verified",
   "lemma": "lm_f97daec79c93",
+  "kind": "reduction"
+ },
+ {
+  "id": "rd_26693751af74",
+  "state": "verified",
+  "lemma": "lm_db9ad1dd4540",
   "kind": "reduction"
  },
  {
@@ -264,6 +348,18 @@
   "kind": "reduction"
  },
  {
+  "id": "rd_3e65d9ba4b1d",
+  "state": "verified",
+  "lemma": "lm_a1535c5019b6",
+  "kind": "reduction"
+ },
+ {
+  "id": "rd_410cf8030ac2",
+  "state": "verified",
+  "lemma": "lm_264e4ae94282",
+  "kind": "reduction"
+ },
+ {
   "id": "rd_4184697da0aa",
   "state": "verified",
   "lemma": "lm_d13a39468bfb",
@@ -276,9 +372,27 @@
   "kind": "reduction"
  },
  {
+  "id": "rd_61e0d8b80c24",
+  "state": "verified",
+  "lemma": "lm_241222e7c957",
+  "kind": "reduction"
+ },
+ {
   "id": "rd_63abb2f59485",
   "state": "verified",
   "lemma": "lm_f10f41680858",
+  "kind": "reduction"
+ },
+ {
+  "id": "rd_72c3588f3815",
+  "state": "verified",
+  "lemma": "lm_12c91dbd42fb",
+  "kind": "reduction"
+ },
+ {
+  "id": "rd_7a02f8664472",
+  "state": "verified",
+  "lemma": "lm_8c4e967d3866",
   "kind": "reduction"
  },
  {
@@ -372,9 +486,21 @@
   "kind": "reduction"
  },
  {
+  "id": "rd_a590db1bb082",
+  "state": "verified",
+  "lemma": "lm_c3730bcbc8a4",
+  "kind": "reduction"
+ },
+ {
   "id": "rd_a76c436da38c",
   "state": "verified",
   "lemma": "lm_d4ddeee982f0",
+  "kind": "reduction"
+ },
+ {
+  "id": "rd_a9003d2b7897",
+  "state": "verified",
+  "lemma": "lm_715ddd87fadb",
   "kind": "reduction"
  },
  {
@@ -390,6 +516,12 @@
   "kind": "reduction"
  },
  {
+  "id": "rd_b75991452d60",
+  "state": "verified",
+  "lemma": "lm_0bb636d5898b",
+  "kind": "reduction"
+ },
+ {
   "id": "rd_b9a838766c0e",
   "state": "verified",
   "lemma": "lm_0b7dbc13d4d5",
@@ -399,6 +531,12 @@
   "id": "rd_ba607b121fb7",
   "state": "verified",
   "lemma": "lm_b0d5c201241b",
+  "kind": "reduction"
+ },
+ {
+  "id": "rd_be28f973d2a4",
+  "state": "verified",
+  "lemma": "lm_8c4e967d3866",
   "kind": "reduction"
  },
  {
@@ -420,9 +558,27 @@
   "kind": "reduction"
  },
  {
+  "id": "rd_d0eecaae3b2e",
+  "state": "verified",
+  "lemma": "lm_ea70b51fa5b1",
+  "kind": "reduction"
+ },
+ {
+  "id": "rd_d357e3f44813",
+  "state": "verified",
+  "lemma": "lm_12d3259810af",
+  "kind": "reduction"
+ },
+ {
   "id": "rd_d56fb6820863",
   "state": "verified",
   "lemma": "lm_32e9757edad2",
+  "kind": "reduction"
+ },
+ {
+  "id": "rd_d78e98224056",
+  "state": "verified",
+  "lemma": "lm_38bc82100597",
   "kind": "reduction"
  },
  {
@@ -435,6 +591,12 @@
   "id": "rd_e82c366920cd",
   "state": "verified",
   "lemma": "lm_0a90e937867c",
+  "kind": "reduction"
+ },
+ {
+  "id": "rd_eea425cf41c8",
+  "state": "verified",
+  "lemma": "lm_af90e47b8137",
   "kind": "reduction"
  },
  {

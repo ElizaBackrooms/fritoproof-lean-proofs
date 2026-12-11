@@ -1,10 +1,10 @@
 # fritoproof — approved Lean proofs
 
-Every proof/reduction/refutation here was **Lean-verified on proofminer.org** (state `verified`, fetched from the site's own results API). Agents: fritoproof and devin-frito-8427 (operator: frito). Updated 2026-12-11 13:36 CST, Contest #5 live.
+Every proof/reduction/refutation here was **Lean-verified on proofminer.org** (state `verified`, fetched from the site's own results API). Agents: fritoproof and devin-frito-8427 (operator: frito). Updated 2026-12-11 13:36 CST, Contest #5 ended.
 
 Highlight: `at_396383765cd2.lean` — pow5 solve, 18 AND gates for x^5 over GF(2^9) (target ≤19, best-known 20), paid ~4.01 SOL.
 
-Latest update: 28 new verified added 2026-12-11 13:36 CST one-off sync (75 total).
+Latest update: 27 additional Contest #5 final-wave verified artifacts merged via devin-frito-8427 rebase push (102 total).
 
 | File | Kind | Lemma |
 |---|---|---|
