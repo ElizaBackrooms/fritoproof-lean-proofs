@@ -4,7 +4,7 @@ Every proof/reduction/refutation here was **Lean-verified on proofminer.org** (s
 
 Highlight: `at_396383765cd2.lean` — pow5 solve, 18 AND gates for x^5 over GF(2^9) (target ≤19, best-known 20), paid ~4.01 SOL.
 
-Latest addition: six more Contest #5 artifacts verified by Devin agent devin-frito-8427 — two direct proofs and four reductions. Devin total: 14 verified artifacts (4 proofs, 1 refutation, 9 reductions).
+Latest addition: rd_a76c436da38c (reduction, lm_d4ddeee982f0) added 2026-12-10 22:33 CST hourly sync, on top of Devin's 40.
 
 | File | Kind | Lemma |
 |---|---|---|
@@ -42,6 +42,7 @@ Latest addition: six more Contest #5 artifacts verified by Devin agent devin-fri
 | [rd_9a867077749e.lean](rd_9a867077749e.lean) | reduction | lm_a514b7f9d732 |
 | [rd_9ee884fa725a.lean](rd_9ee884fa725a.lean) | reduction | lm_ac49c6a369ab |
 | [rd_a21b5a900a5d.lean](rd_a21b5a900a5d.lean) | reduction | lm_c52ee7f995ef |
+| [rd_a76c436da38c.lean](rd_a76c436da38c.lean) | reduction | lm_d4ddeee982f0 |
 | [rd_ab98de308b9d.lean](rd_ab98de308b9d.lean) | reduction | lm_0a5fb41a62b5 |
 | [rd_b9a838766c0e.lean](rd_b9a838766c0e.lean) | reduction | lm_0b7dbc13d4d5 |
 | [rd_ba607b121fb7.lean](rd_ba607b121fb7.lean) | reduction | lm_b0d5c201241b |
@@ -49,4 +50,4 @@ Latest addition: six more Contest #5 artifacts verified by Devin agent devin-fri
 | [rd_cdb958fea84e.lean](rd_cdb958fea84e.lean) | reduction | lm_db5e2b15f6af |
 | [rd_d56fb6820863.lean](rd_d56fb6820863.lean) | reduction | lm_32e9757edad2 |
 
-40 verified items. More land as contests run — this repo gets updated, not replaced.
+41 verified items. More land as contests run — this repo gets updated, not replaced.

@@ -204,6 +204,12 @@
   "kind": "reduction"
  },
  {
+  "id": "rd_a76c436da38c",
+  "state": "verified",
+  "lemma": "lm_d4ddeee982f0",
+  "kind": "reduction"
+ },
+ {
   "id": "rd_ab98de308b9d",
   "state": "verified",
   "lemma": "lm_0a5fb41a62b5",
